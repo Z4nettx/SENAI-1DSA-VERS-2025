@@ -8,9 +8,5 @@ Repositório das aulas de **Versionamento de código (Git e GitHub)**, presentes
 
 ## Conteúdo
 
-| Pasta | Descrição | Repositório original |
-| --- | --- | --- |
-| [Aula-Versionamentos-21-02](Aula-Versionamentos-21-02) | Aula de versionamento de 21/02/2025 | `Aula-Versionamentos` |
-| [Teste-Git-v2](Teste-Git-v2) | Teste prático de Git (segunda versão) | `TesteGitv2` |
-
-O histórico de commits dos repositórios originais foi preservado na migração.
+- [Aula-Versionamentos-21-02](Aula-Versionamentos-21-02): aula de versionamento de 21/02/2025
+- [Teste-Git-v2](Teste-Git-v2): teste prático de Git (segunda versão)
